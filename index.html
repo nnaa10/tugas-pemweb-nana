@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Elegan - Nana Niagi Lego</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-body: #fdfdfc;
+            --bg-card: #ffffff;
+            --primary: #1a202c;
+            --accent: #b79c7d;
+            --text-dark: #111111;
+            --slate: #555555;
+            --border: #e8e8e2;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1050px; margin: 40px auto; padding: 0 25px; }
+
+        header {
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 60px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 5px solid var(--accent);
+        }
+
+        .profile-img {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            border: 2px solid var(--accent);
+            object-fit: cover;
+            z-index: 1;
+        }
+
+        .header-info { z-index: 1; flex: 1; }
+        .header-info h1 { 
+            font-family: 'Cormorant Garamond', serif; 
+            margin: 0; 
+            font-size: 3rem; 
+            font-weight: 700;
+        }
+        
+        .header-info p.tagline { 
+            margin: 10px 0 20px 0; 
+            font-size: 1rem; 
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            font-size: 0.8rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 15px;
+        }
+
+        .cv-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 30px; margin-top: 40px; }
+
+        .card {
+            background: var(--bg-card);
+            padding: 35px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border: 1px solid var(--border);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--primary);
+            font-size: 1.6rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .timeline-item { margin-bottom: 25px; padding-left: 15px; border-left: 2px solid var(--accent); }
+        .timeline-item h3 { margin: 0; font-size: 1.1rem; color: var(--primary); font-weight: 600; }
+        .timeline-item .date { font-size: 0.8rem; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+        .timeline-item .institution { font-weight: 500; font-size: 0.9rem; color: var(--slate); display: block; }
+        .timeline-item ul { margin: 10px 0 0 0; padding-left: 18px; font-size: 0.85rem; color: var(--slate); }
+        .timeline-item li { margin-bottom: 4px; }
+
+        .skill-tag { 
+            border: 1px solid var(--accent);
+            color: var(--primary); 
+            padding: 4px 10px; 
+            display: inline-block;
+            font-size: 0.7rem; 
+            font-weight: 600; 
+            text-transform: uppercase;
+            margin: 0 5px 8px 0;
+        }
+
+        .module-box { 
+            background: #fdfdfc; 
+            padding: 15px; 
+            margin-bottom: 12px; 
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+        }
+        .module-box h4 { margin: 0; font-size: 0.9rem; color: var(--primary); }
+        .module-box p { margin: 5px 0 0 0; font-size: 0.8rem; color: var(--slate); }
+
+        .footer-text { text-align: center; margin: 40px 0; color: #999; font-size: 0.7rem; letter-spacing: 1px; }
+
+        @media (max-width: 900px) {
+            .cv-grid { grid-template-columns: 1fr; }
+            header { flex-direction: column; text-align: center; padding: 40px; }
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="foto-nana.jpg" alt="Nana Niagi Lego" class="profile-img">
+        <div class="header-info">
+            <h1>NANA NIAGI LEGO</h1>
+            <p class="tagline">Sistem Informasi | Desain & Komunikasi Digital</p>
+            <div class="contact-grid">
+                <div>📍 Manado, Sulawesi Utara</div>
+                <div>📞 082191874121</div>
+                <div>📧 nana538481@gmail.com</div>
+                <div>🔗 linkedin.com/in/nana-n-lego</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="cv-grid">
+        <div class="left-col">
+            <div class="card">
+                <h2>Profil</h2>
+                <p style="font-size: 0.85rem; color: var(--slate);">Saya adalah mahasiswa aktif Sistem Informasi yang memiliki minat pada dunia desain, teknologi, dan komunikasi digital. Memiliki pengalaman sebagai staf publikasi di organisasi kampus, saya terbiasa membuat konten visual sederhana dan membantu pengelolaan media sosial. Saat ini saya terus mengembangkan diri dalam bidang sistem informasi serta siap belajar hal-hal baru dan bekerja secara tim dengan semangat dan tanggung jawab.</p>
+            </div>
+
+            <div class="card">
+                <h2>Keahlian</h2>
+                <div class="skill-group">
+                    <span class="skill-tag">Canva (Menengah)</span>
+                    <span class="skill-tag">CapCut (Menengah)</span>
+                    <span class="skill-tag">Microsoft Word (Dasar)</span>
+                    <span class="skill-tag">Figma (Dasar)</span>
+                    <span class="skill-tag">SQL & Python</span>
+                </div>
+                <p style="font-size: 0.8rem; color: var(--slate); margin-top: 10px;"><b>Soft Skills:</b> Komunikasi visual, dokumentasi digital, editing video, adaptif belajar teknologi baru.</p>
+            </div>
+
+            <div class="card">
+                <h2>Penghargaan</h2>
+                <ul style="font-size: 0.85rem; padding-left: 15px; color: var(--slate);">
+                    <li>Lulus Digital Talent Scholarship 2024 - Manajemen Operasional Bisnis</li>
+                    <li>Lolos Seleksi Lomba Menulis Cerpen dan Puisi oleh Elunar Publisher & Puspus</li>
+                    <li>Lulus Pelatihan Huawei HCIA-AI V3.5</li>
+                    <li>Peserta Lomba UI/UX – GEMASTIK (Divisi UX Design)</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Portofolio</h2>
+                <p style="font-size: 0.8rem;">Akses dokumen pendukung:</p>
+                <a href="https://drive.google.com/drive/folders/1yPKEhssSFtQywfd04vcwKM0wE24ubaC8" style="font-size: 0.8rem; color: var(--primary); font-weight: 600; text-decoration: none;">Google Drive Portfolio</a>
+            </div>
+        </div>
+
+        <div class="right-col">
+            <div class="card">
+                <h2>Pendidikan</h2>
+                <div class="timeline-item">
+                    <span class="date">Agu 2023 - Sekarang</span>
+                    <h3>Universitas Sam Ratulangi - Manado</h3>
+                    <span class="institution">Sistem Informasi | IPK 3.80 / 4.00</span>
+                    <ul>
+                        <li>Pengurus Himpunan Mahasiswa Sistem Informasi (Publikasi & Dokumentasi)</li>
+                        <li>Pengurus Youth Rangers Sulut (Social Media Marketing)</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">Jul 2020 - Jul 2023</span>
+                    <h3>SMA Negeri 1 Halut - Halmahera Utara</h3>
+                    <span class="institution">MIPA (Ilmu Eksakta)</span>
+                    <p style="font-size: 0.85rem; color: var(--slate); margin-top: 5px;">Mempelajari dasar-dasar Matematika, Fisika, Kimia, dan Biologi untuk melatih logika dan analisis.</p>
+                    <ul>
+                        <li>Anggota OSIS (Organisasi Siswa Intra Sekolah)</li>
+                        <li>Aktif merancang kegiatan sekolah, lomba antar kelas, dan bakti sosial</li>
+                        <li>Koordinasi tim dan komunikasi antar siswa serta guru</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Pengalaman Organisasi</h2>
+                <div class="timeline-item">
+                    <span class="date">Jun 2025 - 2026</span>
+                    <h3>Himpunan Mahasiswa Sistem Informasi- Staf Publikasi & Dokumentasi</h3>
+                    <ul>
+                        <li>Membuat desain dan konten untuk keperluan publikasi kegiatan</li>
+                        <li>Menyebarkan informasi melalui media sosial</li>
+                        <li>Mendokumentasikan kegiatan dalam bentuk foto dan video</li>
+                        <li>Mengelola arsip dokumentasi laporan</li>
+                        <li>Menggunakan Canva & CapCut dalam proses kolaborasi tim</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">Okt 2024</span>
+                    <h3>SI Berkompetisi (SIBER) - Unsrat</h3>
+                    <p style="font-size: 0.85rem; color: var(--slate);">Wadah pengembangan potensi teknologi (UI/UX, Programming, Business IT Challenge).</p>
+                    <ul>
+                        <li>Mendesain konten promosi IG Feed, Story, Poster, dan Countdown</li>
+                        <li>Mendokumentasikan seluruh rangkaian kegiatan foto & video</li>
+                        <li>Menyusun laporan dokumentasi visual arsip organisasi</li>
+                        <li>Bekerja sama antar divisi untuk komunikasi publik yang baik</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">Nov 2023 - Jan 2025</span>
+                    <h3>Youth Ranger Sulut - Staf Social Media Marketing</h3>
+                    <ul>
+                        <li>Membuat konten kreatif seputar kegiatan organisasi</li>
+                        <li>Menyusun jadwal dan strategi unggahan efektif</li>
+                        <li>Mengelola akun Instagram dan membangun engagement audiens</li>
+                        <li>Mendokumentasikan kegiatan organisasi secara digital</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Modul Akademik Terpilih</h2>
+                <div class="module-box">
+                    <h4>Sistem Basis Data (2025)</h4>
+                    <p>Database relasional, query SQL (SELECT, INSERT, UPDATE, DELETE), konsep ERD, dan struktur tabel.</p>
+                </div>
+                <div class="module-box">
+                    <h4>Interaksi Manusia dan Komputer (2024)</h4>
+                    <p>Prinsip dasar UI/UX, usability, layout, interaksi visual, dan pembuatan wireframe sederhana.</p>
+                </div>
+                <div class="module-box">
+                    <h4>Pengantar Pemrograman (2023)</h4>
+                    <p>Logika pemrograman, Python, kalkulasi, percabangan, perulangan, algoritma, dan debugging.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-text">&copy; 2026 Nana Niagi Lego. All Rights Reserved.</div>
+</div>
+
+</body>
+</html>
